@@ -52,7 +52,7 @@
   <Version></Version>
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <Banner>http://i.imgur.com/aXdzX1v.png</Banner>
-  <Icon>http://i.imgur.com/klXXMjw.png</Icon>
+  <Icon>https://raw.githubusercontent.com/pducharme/docker-containers/templates/images/plexconnect-icon.png</Icon>
 </Container>
 
 
