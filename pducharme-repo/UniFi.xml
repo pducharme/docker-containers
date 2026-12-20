@@ -49,6 +49,6 @@
   <Version></Version>
   <WebUI>https://[IP]:[PORT:8443]/manage</WebUI>
   <Banner>http://i.imgur.com/dD9ub3n.png</Banner>
-  <Icon>http://i.imgur.com/dD9ub3n.png</Icon>
+  <Icon>https://raw.githubusercontent.com/pducharme/docker-containers/templates/images/shared-dd9ub3n-icon.png</Icon>
 </Container>
 
